@@ -18,11 +18,10 @@
 
 ## 💫 About Me
 
-- 🔭 Currently working as a **Frontend-focused Software Developer** at [Unolo](https://unolo.com/)
-- 🌱 Expanding my skills in **Next.js, GraphQL, and Testing**
+- 🔭 Currently working as a **Software Developer** at [DataExpert.io](https://www.dataexpert.io/)
+- 🌱 Expanding my skills in **Docker, Gen AI, Prompt Eng**
 - 👨‍💻 Check out my projects at [adityagusain.com](https://adityagusain.com/)
 - 📫 Reach me at **adisandi3112002@gmail.com**
-- 🎤 Fun fact: **I'm also a talented singer**
 
 ## 🛠️ Tech Stack
 
