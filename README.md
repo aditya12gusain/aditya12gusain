@@ -40,7 +40,7 @@
 
 <div align="center">
 
-| | |
+| 🧭 | **What I'm up to** |
 |:-:|:-|
 | ⚡ | Technical Lead at [DataExpert.io](https://www.dataexpert.io/) since Sep 2025 |
 | 🧠 | Building AI features on Postgres with pgvector and Claude |
